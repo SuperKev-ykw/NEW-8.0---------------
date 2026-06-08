@@ -1,0 +1,18 @@
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\keil5\ARM\ARMCC\Bin'
+Build target 'Target 1'
+Before Build - User command #1: Tools\strip_bom.bat
+
+D:\STUDY\STM32_CAR\NEW_car\NEW 8.0 基础驱动 循迹+云台 (双环循迹)>锘匡豢@echo off 
+'锘匡豢@echo' 不是内部或外部命令，也不是可运行的程序
+或批处理文件。
+
+D:\STUDY\STM32_CAR\NEW_car\NEW 8.0 基础驱动 循迹+云台 (双环循迹)>powershell -Command "Get-ChildItem ..\ -Include *.c,*.h -Recurse | ForEach-Object { $b=[System.IO.File]::ReadAllBytes($_.FullName); $s=0; while ($b.Length-ge3 -and $b[0]-eq0xEF -and $b[1]-eq0xBB -and $b[2]-eq0xBF){$b=$b[3..($b.Length-1)];$s++} if($s-gt0){[System.IO.File]::WriteAllBytes($_.FullName,$b);Write-Host('Fixed: '+$_.Name)} }" 
+Fixed: main.c
+compiling main.c...
+User\main.c(261): warning:  #1-D: last line of file ends without a newline
+  }
+User\main.c: 1 warning, 0 errors
+linking...
+Program Size: Code=16248 RO-data=2628 RW-data=148 ZI-data=2508  
+".\Objects\project.axf" - 0 Error(s), 1 Warning(s).
+Build Time Elapsed:  00:00:07
